@@ -20,7 +20,6 @@ VENDOR_PATH := vendor/allwinner/eros-p1
 # overlays. The device tree supplies board-specific init, media and mount files.
 x9_vendor_files := $(call find-copy-subdir-files,*,$(VENDOR_PATH)/proprietary/vendor,$(TARGET_COPY_OUT_VENDOR))
 x9_vendor_exclusions := \
-    $(VENDOR_PATH)/proprietary/vendor/etc/selinux/% \
     %:$(TARGET_COPY_OUT_VENDOR)/build.prop \
     %:$(TARGET_COPY_OUT_VENDOR)/default.prop \
     %:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build.prop \
