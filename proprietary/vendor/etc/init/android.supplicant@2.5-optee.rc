@@ -1,4 +1,5 @@
 service optee /vendor/bin/hw/tee_supplicant
+    oneshot
     class early_hal
 
 on post-fs-data
