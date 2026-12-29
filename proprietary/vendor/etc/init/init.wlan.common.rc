@@ -43,4 +43,4 @@ on property:persist.vendor.overlay.wlan_vendor=aic
     setprop wifi.direct.interface p2p-dev-wlan0
 
 on property:persist.vendor.overlay.wlan_vendor=seekwave
-    setprop wifi.direct.interface p2p-dev-wlan0
+    setprop wifi.direct.interface p2p0
