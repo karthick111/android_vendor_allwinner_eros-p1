@@ -33,4 +33,8 @@ x9_vendor_exclusions := \
     %:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration.xml \
     %:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \
     %:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_V1_0.xml
+# Newer device trees generate the VP9 library from the stock input.
+ifneq ($(wildcard device/allwinner/eros-p1/patch-vp9.py),)
+x9_vendor_exclusions += %:$(TARGET_COPY_OUT_VENDOR)/lib/libawvp9HwAL.so
+endif
 PRODUCT_COPY_FILES += $(filter-out $(x9_vendor_exclusions),$(x9_vendor_files))
